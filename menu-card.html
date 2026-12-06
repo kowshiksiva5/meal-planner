@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Menu 7–12 Dec</title>
+<style>
+  :root {
+    --bg: #1d1511;        /* roasted coffee */
+    --card: #2a1f19;
+    --line: #3d2e25;
+    --ink: #f4e7d4;       /* ghee */
+    --muted: #bfa98f;
+    --dry: #f2b33d;       /* turmeric */
+    --wet: #9fcf7a;       /* curry leaf */
+    --chicken: #ef7a5c;   /* chilli */
+  }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); }
+  body { font: 500 24px/1.3 -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .card { width: 640px; padding: 36px 36px 30px; box-sizing: border-box; }
+  h1 { margin: 0; font-size: 36px; font-weight: 700; }
+  .dates { margin: 4px 0 26px; color: var(--muted); font-size: 22px; }
+  table { width: 100%; border-collapse: collapse; }
+  th { text-align: left; font-size: 18px; font-weight: 600; padding: 0 12px 10px; }
+  th.dry { color: var(--dry); } th.wet { color: var(--wet); }
+  td { padding: 16px 12px; border-top: 1px solid var(--line); vertical-align: top; }
+  td.day { width: 74px; color: var(--muted); font-weight: 600; }
+  td.day b { display: block; color: var(--ink); font-size: 24px; }
+  td.day span { font-size: 17px; }
+  tr.chicken td { background: #33221b; }
+  tr.chicken td.dish-dry { color: var(--chicken); font-weight: 650; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>This week's menu</h1>
+  <div class="dates">Mon 7 – Sat 12 Dec</div>
+  <table>
+    <tr><th></th><th class="dry">🥘 Dry</th><th class="wet">🍲 Wet</th></tr>
+    <tr><td class="day"><b>Mon</b><span>7</span></td><td class="dish-dry">Bhindi fry</td><td>Palak pappu</td></tr>
+    <tr><td class="day"><b>Tue</b><span>8</span></td><td class="dish-dry">Cabbage fry</td><td>Chikkudukaya tomato curry</td></tr>
+    <tr class="chicken"><td class="day"><b>Wed</b><span>9</span></td><td class="dish-dry">🍗 Chicken ghee roast</td><td>Coconut rice</td></tr>
+    <tr><td class="day"><b>Thu</b><span>10</span></td><td class="dish-dry">Paneer chilli bhurji</td><td>Rajma curry</td></tr>
+    <tr><td class="day"><b>Fri</b><span>11</span></td><td class="dish-dry">Totakura fry</td><td>Chana curry</td></tr>
+    <tr class="chicken"><td class="day"><b>Sat</b><span>12</span></td><td class="dish-dry">🍗 Andhra chicken fry</td><td>Bagara rice</td></tr>
+  </table>
+</div>
+</body>
+</html>

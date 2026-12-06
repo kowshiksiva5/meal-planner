@@ -21,12 +21,14 @@ These do not rotate. They hold their slot every week.
 | Dish | Notes |
 |---|---|
 | Aloo fry | |
-| Bhindi fry | |
+| [Bhindi fry](https://youtube.com/shorts/NXGVO_wQuek) | |
 | Dondakaya fry | |
 | [Mushroom fry](https://youtu.be/vfqv-Su5-f8) | Pepper fry style |
 | Beetroot fry | |
 | Haricot beans fry | |
 | Egg bhurji | Chapathi day only |
+| Paneer chilli bhurji | Added 6 Dec 2026. Works with roti. Dairy |
+| [Totakura (amaranth) fry](https://www.youtube.com/watch?v=OZxejP17R1I) | Added 6 Dec 2026 |
 | [Andhra chicken fry](https://youtu.be/hnVYrK7yeMw) | Saturday anchor from 19 Oct 2026 |
 | Chicken ghee roast | Midweek anchor |
 
@@ -37,7 +39,7 @@ list only carries six rotating options. These fill the gap:
 
 | Dish |
 |---|
-| Cabbage fry |
+| [Cabbage fry](https://youtu.be/72SKQYRuMzY) |
 | [Carrot-beans fry](https://youtu.be/48QMJ1Zi2uY) |
 | Capsicum fry |
 | Goru chikkudu (cluster beans) fry |
@@ -57,7 +59,6 @@ list only carries six rotating options. These fill the gap:
 | Majjiga charu | Curd | No longer tied to the ghee roast |
 | Majjiga pulusu | Curd | |
 | Gummadikaya pulusu | Sour | |
-| [Beerakaya milk](https://youtu.be/6l14xxYIUg4) | | |
 | Soya curry | | |
 | Sweet potato curry | | Mild, sits well under the ghee roast |
 | Chicken curry (tight) | | Off the Saturday anchor from 19 Oct 2026 |
@@ -66,7 +67,8 @@ list only carries six rotating options. These fill the gap:
 
 Gutthi vankaya curry was removed from the list on 30 Aug 2026. Kaju paneer,
 prawns curry, drumstick cashew and drumstick cashew milk were removed on
-19 Oct 2026 — no cashew-heavy curries (rule 16).
+19 Oct 2026 — no cashew-heavy curries (rule 16). Beerakaya milk was removed on 6 Dec 2026:
+the household doesn't like it.
 
 ### Added 19 Oct 2026
 
@@ -77,8 +79,15 @@ Simple home curries, no cashew, to replace the ones that went:
 | [Chole (chana masala)](https://youtu.be/wKHdBZuDpOk) | Works with roti |
 | Bobbarlu (black-eyed peas) curry | Works with roti. Not in the same week as chole |
 | Gobi (cauliflower) tomato curry | Works with roti |
-| Chikkudukaya (broad beans) tomato curry | Works with roti |
+| [Chikkudukaya (broad beans) tomato curry](https://youtu.be/dyXcMqySDXk) | Works with roti |
 | Mulakkada (drumstick) tomato curry | Rice mainly |
+
+### Added 6 Dec 2026
+
+| Dish | Notes |
+|---|---|
+| Rajma curry | Works with roti |
+| Chana curry | Works with roti. Not in the same week as chole or bobbarlu |
 
 ### Which wets work with roti
 
@@ -87,7 +96,22 @@ curry, chole, bobbarlu curry, gobi tomato curry, chikkudukaya tomato curry.
 Charus, pulusus, sambar and the milk curries are too thin for roti, so pair
 them with a dry that carries the roti.
 
+### Liked combinations
+
+The household liked these pairings (6 Dec 2026). Reuse them as pairs when
+the rotation allows.
+
+| Dry | Wet |
+|---|---|
+| Bhindi fry | Palak pappu |
+| Cabbage fry | Chikkudukaya tomato curry |
+| Paneer chilli bhurji | Rajma curry |
+| Totakura fry | Chana curry |
+
 Plan from this list only. Don't add outside dishes unless asked.
+
+No video needed for bagara rice, chicken, chana, rajma or paneer chilli
+bhurji: the cook knows them (6 Dec 2026).
 
 ---
 
@@ -97,6 +121,7 @@ Plan from this list only. Don't add outside dishes unless asked.
 |---|---|
 | Plain white rice | Default, every day |
 | Bagara rice | Chicken days only (Wed + Sat) |
+| [Coconut rice](https://youtu.be/mD9Fa0ZDgVY) | Chicken-day swap for bagara rice. Week of 7 Dec 2026: Wed coconut, Sat bagara |
 | Millet rice | Paused |
 | Brown rice | Paused |
 | Roti / chapathi | 200 g a day, alongside rice. Not on the ghee roast day |

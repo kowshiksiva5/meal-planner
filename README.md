@@ -9,7 +9,9 @@ meal-planner/
 ├── rules.md              the ruleset
 ├── dishes.md             master dish list, fixed anchors, dry/wet split
 ├── current-week.md       the in-progress week (rule 24)
-├── cook-message.txt      this week in Hindi for the cook, WhatsApp-ready
+├── cook-message.txt      this week in Hindi, for "822 Kaveri" only
+├── menu-card.html        this week's table for "The StackHouse" group
+├── render-card.js        menu-card.html -> menu-card.png (2x, dark)
 └── weeks/
     ├── TEMPLATE.md       copy this for a new week
     ├── 2026-08-17.md
@@ -33,14 +35,23 @@ sessions; this folder is the memory, so read it directly — nothing to paste.
    eaten, and say so.
 3. **Plan the week** into `current-week.md` from last week's bank. Link each
    dish to its recipe video from `dishes.md`.
-4. **Show the cook message in English** in chat (format below) and wait for
-   approval. A correction that sounds standing ("never", "every Saturday")
-   goes into `rules.md` / `dishes.md` straight away; if unclear, ask once.
-5. **Write `cook-message.txt` in Hindi**, line for line from the approved
-   English.
-6. **Draft it in WhatsApp** to Kamal (below). Send only after the user says
-   send, and confirm it shows Delivered.
-7. **Commit and push** — `git add -A && git commit && git push`. Remote is the public repo `kowshiksiva5/meal-planner`; keep keys and phone numbers out.
+4. **Show the plan as a table** in chat and wait for approval. A correction
+   that sounds standing ("never", "every Saturday") goes into `rules.md` /
+   `dishes.md` straight away; if unclear, ask once.
+5. **Ask which dishes get a video this week** (the user sends links). Strip
+   `?si=` from links and check each title matches its dish:
+   `curl -s "https://www.youtube.com/oembed?format=json&url=<link>"`.
+6. **Write both messages** (formats below): `cook-message.txt` in Hindi, and
+   `menu-card.html` rendered to `menu-card.png` with `render-card.js`. Show
+   the exact Hindi text and the image in chat. Change, show again, repeat.
+7. **Hand over for sending.** Default: the user sends. Put the image on the
+   clipboard (`osascript -e 'set the clipboard to (read (POSIX file
+   "<abs path>/menu-card.png") as «class PNGf»)'`) and leave the Hindi in chat
+   to copy. Open WhatsApp only when the user says "send" for that exact
+   version (see Drafting).
+8. **Record and commit.** Note in `current-week.md` what was sent and by whom.
+   `git add -A && git commit`. Push only when the user says push: remote is
+   the public repo `kowshiksiva5/meal-planner`; keep keys and phone numbers out.
 
 ## Once the week is done
 
@@ -58,9 +69,13 @@ next routine does it.
 - Chicken quantity isn't planned — it's told to the cook on the day.
 - Roti is 200 g a day, none on the ghee roast day.
 - The user picks recipe videos, Hindi where possible. Store each link on its
-  dish in `dishes.md` so later weeks reuse it.
+  dish in `dishes.md` so later weeks reuse it. No video for dishes the cook
+  already knows (bagara rice, chicken, chana, rajma, paneer chilli).
 - Corrections come short and dictated ("Sat also andhra chicken fry"). Apply
   them and confirm in a line; save questions for real forks.
+- 6 Dec 2026: the Hindi menu went to The StackHouse by mistake, and the agent
+  started opening WhatsApp before the user had seen the final text. Since
+  then: show the exact final message first, and the user sends by default.
 
 ## Adding a dish
 
@@ -68,35 +83,51 @@ Add it to the right table in `dishes.md`, linked to its recipe video if there
 is one. Note whether it's dry or wet, whether it works with roti, and flag it
 if it's sour or curd-based — those drive the pairing rules.
 
-## Sending to the cook
+## Sending
 
-Kamal (WhatsApp: "Kamal Cook bhaiya") reads Hindi only.
+Two chats, two messages. Never mix them.
+
+| Message | Chat | When |
+|---|---|---|
+| `cook-message.txt` (Hindi) | **822 Kaveri** | Only after the user confirms it |
+| `menu-card.png` (English table, as an image) | **The StackHouse** group | Only after the user approves it |
+
+**Never send Hindi to The StackHouse.** (Rule from 6 Dec 2026, after the
+Hindi menu was posted there by mistake at 10:41 pm.) Kamal, the cook, reads
+Hindi only.
 
 **Message format** (`cook-message.txt`):
 
 - Devanagari. WhatsApp `*bold*` day headings, one block per day.
-- 🥘 dry, 🍲 wet, 🍗 chicken, 🥚 egg, 🍚 base. `▶️ <link>` under each dish that
-  has a video.
-- Top lines: the dates, "rice every day, roti 200 g except Wednesday", "cook
-  once, serve at lunch and dinner", "▶️ = video".
+- 🥘 dry, 🍲 wet, 🍗 chicken, 🥚 egg, 🍚 base. `▶️ <link>` only under dishes
+  whose link the user gave for that week. No other saved links (6 Dec 2026).
+- Dish names in Hindi only: no Telugu in brackets, no notes. Chicken lines
+  are the Hindi name alone, no link (6 Dec 2026).
+- Top lines: the dates, "cook once, serve at lunch and dinner", "▶️ = video".
+- No plain rice or roti lines (6 Dec 2026). Coconut or bagara rice stays as a
+  dish on its day.
 - No chicken quantities.
 
-**Drafting it** — WhatsApp Web in Edge Beta, driven with AppleScript
-`execute (active tab of window id N) javascript`:
+**Drafting it** (only after the user says send). Use Google Chrome, the
+user's main browser from 6 Dec 2026, in its own new window. Not yet tested
+end to end in Chrome: on 6 Dec a new window opened with AppleScript closed
+itself, and Edge Beta's AppleScript hung for minutes. If either happens, stop
+and fall back to the clipboard hand-over.
 
-1. Open a new Edge Beta window on `https://web.whatsapp.com` and keep its
-   window id. Wait for `#side` to exist (chats take ~20 s to load).
+1. Open a new window on `https://web.whatsapp.com`. Find it again by URL, not
+   by window id (Chrome's ids overflow AppleScript integers). Wait for `#side`
+   (~20 s). Chrome needs View > Developer > Allow JavaScript from Apple Events.
 2. Search: set `#side input[aria-label="Search or start a new chat"]` with the
    native value setter plus an `input` event. Open the chat by dispatching
    mousedown, mouseup and click on the result's `[role=gridcell]`.
-3. Before every write, check the first line of `#main header` is
-   `Kamal Cook bhaiya` — the user may switch chats in that window.
+3. Before every write, check the first line of `#main header` is the target
+   chat (`822 Kaveri` for Hindi, `The StackHouse` for the image). The user may
+   switch chats in that window.
 4. The compose box is a Lexical editor. Clear it: select its contents with a
    Range, then in a separate call dispatch `beforeinput` with
-   `deleteContentBackward` (`execCommand('delete')` does nothing). Insert:
-   dispatch a `paste` ClipboardEvent whose DataTransfer holds the text
-   (base64 the file to carry Devanagari through AppleScript). Never send
-   keystrokes — Enter sends.
-5. Diff the compose box's `<p>` lines against the file. On the user's go,
-   click `#main footer button[aria-label="Send"]` and check the last row has
-   the `Delivered` label.
+   `deleteContentBackward`. Insert: dispatch a `paste` ClipboardEvent whose
+   DataTransfer holds the text (base64 the file to carry Devanagari through
+   AppleScript) or the PNG as a File. Never send keystrokes: Enter sends.
+5. Diff the compose box against the file, click
+   `#main footer button[aria-label="Send"]`, and check the last row shows
+   `Delivered`.
