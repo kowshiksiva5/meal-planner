@@ -43,6 +43,10 @@ Previous week: [2 Nov 2026](weeks/2026-11-02.md) (plan only, unconfirmed)
   (the five links the user gave, Hindi names, no rice or roti lines) and the menu image
   for The StackHouse. Not confirmed which ones went out.
 
+- From Tue 8 Dec, Kowshik's plate rules 25 to 30 apply (`rules.md`). This
+  week the paneer is on Thursday, so his half katori is Thursday's. Wed is
+  coconut rice, not bagara: his 100 g counts the same.
+
 ## Allergens this week
 
 Dairy Thu (paneer), wheat in the roti every day but Wed, coconut Wed, cashew

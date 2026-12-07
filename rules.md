@@ -66,3 +66,19 @@
     `weeks/`. It moves into `weeks/` when the next week is planned; days not
     confirmed read `unconfirmed` and count as eaten.
 
+
+## Kowshik's plate (8 Dec 2026 to 8 Jan 2027)
+
+His plan, agreed 7 Dec 2026. The menu stays the same for everyone; these
+rules change only what goes on his plate, plus two habits for the kitchen.
+
+25. Oil goes into each pot measured by the tablespoon, never poured from the
+    bottle.
+26. A raw salad bowl at lunch and dinner every day: cucumber, tomato, onion,
+    carrot.
+27. Chicken days (the ghee roast and the Saturday fry): set aside 150 g of
+    boneless pieces for him, with little gravy.
+28. The ghee roast day has no roti for the house. He still gets two rotis of
+    MillD flour (75 g) at dinner.
+29. Paneer day (Friday by default): half a katori for him.
+30. Rice for him only on the two chicken days: 100 g cooked, at lunch.
