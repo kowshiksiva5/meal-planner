@@ -73,6 +73,9 @@ next routine does it.
   already knows (bagara rice, chicken, chana, rajma, paneer chilli).
 - Corrections come short and dictated ("Sat also andhra chicken fry"). Apply
   them and confirm in a line; save questions for real forks.
+- 13 Dec 2026: don't write or show the Hindi message until the user has
+  finalized the plan. Draft plans go in chat as the English table only;
+  `cook-message.txt` is written after the user approves the table (step 6).
 - 6 Dec 2026: the Hindi menu went to The StackHouse by mistake, and the agent
   started opening WhatsApp before the user had seen the final text. Since
   then: show the exact final message first, and the user sends by default.

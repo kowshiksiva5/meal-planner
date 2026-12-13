@@ -129,7 +129,7 @@ bhurji: the cook knows them (6 Dec 2026).
 |---|---|
 | Plain white rice | Default, every day |
 | Bagara rice | Chicken days only (Wed + Sat) |
-| [Coconut rice](https://youtu.be/mD9Fa0ZDgVY) | Chicken-day swap for bagara rice. Week of 7 Dec 2026: Wed coconut, Sat bagara |
+| [Coconut rice](https://youtu.be/mD9Fa0ZDgVY) | Chicken-day swap for bagara rice. Week of 7 Dec 2026: Wed coconut, Sat bagara. Week of 14 Dec 2026: Wed bagara, Sat coconut |
 | Millet rice | Paused |
 | Brown rice | Paused |
 | Roti / chapathi | 200 g a day, alongside rice. Not on the ghee roast day |
