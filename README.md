@@ -105,7 +105,8 @@ Hindi only.
 - 🥘 dry, 🍲 wet, 🍗 chicken, 🥚 egg, 🍚 base. `▶️ <link>` only under dishes
   whose link the user gave for that week. No other saved links (6 Dec 2026).
 - Dish names in Hindi only: no Telugu in brackets, no notes. Chicken lines
-  are the Hindi name alone, no link (6 Dec 2026).
+  are the Hindi name alone, no link (6 Dec 2026), unless the user gives a
+  chicken video that week (13 Dec 2026: both chicken lines carried one).
 - Top lines: the dates, "cook once, serve at lunch and dinner", "▶️ = video".
 - No plain rice or roti lines (6 Dec 2026). Coconut or bagara rice stays as a
   dish on its day.
