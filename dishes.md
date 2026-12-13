@@ -89,6 +89,14 @@ Simple home curries, no cashew, to replace the ones that went:
 | Rajma curry | Works with roti |
 | Chana curry | Works with roti. Not in the same week as chole or bobbarlu |
 
+### Added 13 Dec 2026
+
+The kitchen made these in the week of 7 Dec, in place of chana and rajma.
+
+| Dish | Notes |
+|---|---|
+| Capsicum curry | Works with roti. Not in the same week as capsicum fry |
+
 ### Which wets work with roti
 
 Soya curry, sweet potato curry, paneer butter masala, egg drop curry, chicken

@@ -1,4 +1,4 @@
-# Current week: 7 Dec 2026
+# Current week: 14 Dec 2026
 
 Working draft. Moves into `weeks/` once Saturday is done and every row reads
 `cooked`.
@@ -8,61 +8,56 @@ have to work with rice and roti.
 
 | Day | Dry | Wet | Base | Status |
 |---|---|---|---|---|
-| Mon | [Bhindi fry](https://youtube.com/shorts/NXGVO_wQuek) | Palak pappu | Rice + roti | planned |
-| Tue | [Cabbage fry](https://youtu.be/72SKQYRuMzY) | [Chikkudukaya (broad beans) tomato curry](https://youtu.be/dyXcMqySDXk) | Rice + roti | planned |
-| Wed | Chicken ghee roast | — | [Coconut rice](https://youtu.be/mD9Fa0ZDgVY) (no roti) | planned |
-| Thu | Paneer chilli bhurji | Rajma curry | Rice + roti | planned |
-| Fri | [Totakura (amaranth) fry](https://www.youtube.com/watch?v=OZxejP17R1I) | Chana curry | Rice + roti | planned |
+| Mon | Dondakaya (ivy gourd) fry | Tomato pappu | Rice + roti | planned |
+| Tue | [Carrot-beans fry](https://youtu.be/48QMJ1Zi2uY) | Gobi (cauliflower) tomato curry | Rice + roti | planned |
+| Wed | Chicken ghee roast | — | Bagara rice (no roti) | planned |
+| Thu | Beetroot fry | Bobbarlu (black-eyed peas) curry | Rice + roti | planned |
+| Fri | Egg bhurji | Paneer butter masala | Rice + roti | planned |
 | Sat | [Andhra chicken fry](https://youtu.be/hnVYrK7yeMw) | — | Bagara rice + roti | planned |
 
-Previous week: [2 Nov 2026](weeks/2026-11-02.md) (plan only, unconfirmed)
+Previous week: [7 Dec 2026](weeks/2026-12-07.md) (cooked, Thu and Fri swapped)
 
 ## Notes
 
-- No plans exist for the weeks of 9 to 30 Nov. The 2 Nov plan was never
-  marked cooked, so it's filed as unconfirmed.
-- Rice on the chicken days, by request: coconut rice Wed, bagara rice Sat.
-  Wed got coconut because the ghee roast is the lighter, Mangalorean-style
-  plate; Sat keeps the usual bagara. Not yet confirmed as a standing change.
-- Friday's egg bhurji + paneer butter masala anchor is off this week, by
-  request. Paneer moved to Thursday as paneer chilli bhurji. Not yet confirmed
-  as a standing change.
-- All four weekday pairings were dictated by the household; they're saved
-  under Liked combinations in `dishes.md`.
-- Beerakaya milk removed from `dishes.md` for good (household doesn't like it).
-- Bobbarlu swapped out for rajma so chana and bobbarlu aren't in the same week
-  (rule 18).
-- Palak pappu is the only sour dish (rule 12). Pappu rotation: tomato → palak.
-- Rajma Thu and chana Fri are back to back; swap Tue and Thu if that's heavy.
+- Out from last week (rules 7, 8, 23): bhindi, palak pappu, cabbage,
+  chikkudukaya tomato curry, totakura, paneer with capsicum, capsicum curry.
+  Capsicum fry waits too (same vegetable).
+- Rajma and chana were not made last week, but both stay out this week:
+  the kitchen chose other dishes over them. Chana can't run with bobbarlu
+  anyway (rule 18).
+- Pappu rotation: palak → tomato. Mango is out of season. Tomato pappu is the
+  week's only sour dish (rule 12).
+- Tomato shows up twice: in Monday's pappu and Tuesday's gobi curry. No
+  roti-friendly wet without tomato or legumes was left after bobbarlu.
+- Friday's egg bhurji + paneer butter masala anchor (rule 6) is back after a
+  week off. Egg runs once (Fri).
+- Wed goes back to bagara rice (rule 4). Last week's coconut rice was a
+  one-week request.
+- Gobi curry and bobbarlu carry the roti; Monday's pappu has dondakaya fry
+  beside it (rule 3).
 - Roti is 200 g a day, every day except Wednesday (rule 3).
-- Recipe videos picked by the household for bhindi, cabbage, chikkudukaya,
-  coconut rice and totakura. None needed for bagara, chicken, chana, rajma or
-  paneer chilli: the cook knows them.
-
-- Sent 6 Dec 2026 by the user: the Hindi message for 822 Kaveri
-  (the five links the user gave, Hindi names, no rice or roti lines) and the menu image
-  for The StackHouse. Not confirmed which ones went out.
-
-- From Tue 8 Dec, Kowshik's plate rules 25 to 30 apply (`rules.md`). This
-  week the paneer is on Thursday, so his half katori is Thursday's. Wed is
-  coconut rice, not bagara: his 100 g counts the same.
+- Kowshik's plate (rules 25 to 30) runs all week: half katori paneer Fri,
+  his 100 g rice at lunch Wed and Sat, two MillD rotis Wed dinner.
+- Every dish is from `dishes.md`.
 
 ## Allergens this week
 
-Dairy Thu (paneer), wheat in the roti every day but Wed, coconut Wed, cashew
-Sat (bagara rice).
+Dairy Fri (paneer), egg Fri, wheat in the roti every day but Wed, cashew Wed
+and Sat (bagara rice).
 
 ## Bank for next week
 
-**Dry** — dondakaya, haricot beans fry, chukkakura, beetroot, mushroom,
-carrot-beans fry, capsicum, goru chikkudu, aratikaya
+**Dry** — haricot beans fry, chukkakura, mushroom, goru chikkudu, aratikaya,
+capsicum fry, plus bhindi, cabbage, totakura and paneer chilli bhurji back
+from 7 Dec
 
-**Wet (works with roti)** — gobi tomato curry, egg drop curry, bobbarlu
-(not with chana), chole (not with chana)
+**Wet (works with roti)** — rajma, chana or chole (one only), egg drop curry
+(not with Fri egg), plus chikkudukaya tomato curry and capsicum curry back
+from 7 Dec
 
-**Wet (rice mainly)** — mango or tomato pappu (rotation), gummadikaya pulusu,
-majjiga charu or majjiga pulusu (one only), mulakkada tomato curry, sambar
-drumstick (with chicken only)
+**Wet (rice mainly)** — palak pappu (next in rotation while mango is out of
+season), gummadikaya pulusu, majjiga charu or majjiga pulusu (one only),
+mulakkada tomato curry, sambar drumstick (with chicken only)
 
 **Held out by request since 12 Oct** — aloo fry, soya curry, sweet potato
 curry
